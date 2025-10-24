@@ -1,0 +1,61 @@
+@media (min-width: 768px) {
+    .hero_structure {
+        display: grid;
+        /* Su algoritmo indica usar lso espacios en vacios del grid para no colapsar el otro */
+        grid-auto-flow: dense;
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+.bloque {
+    height: 40rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.bloque:nth-child(1) {
+    background-color: var(--primario);
+}
+
+.bloque:nth-child(2) {
+    background-image: url(../../assets/img/bloque_1.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.bloque:nth-child(4) {
+    background-image: url(../../assets/img/bloque_2.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.bloque:nth-child(3) {
+    background-color: var(--secundario);
+}
+
+@media (min-width: 768px) {
+    .bloque:nth-child(3) {
+        grid-column: 2/3;
+    }
+}
+
+.bloque-text {
+    /* Para que su ancho sea fijo y la caja flexible no se ajuste al contenido */
+    max-width: 40rem;
+    border-block: 1px solid var(--blanco);
+    color: var(--blanco);
+    padding: 1rem 0;
+}
+
+.bloque-text h2 {
+    text-transform: uppercase;
+}
+
+.bloque-text p {
+    font-size: 2rem;
+}

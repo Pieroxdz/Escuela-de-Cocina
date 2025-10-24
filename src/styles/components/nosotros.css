@@ -1,0 +1,33 @@
+#nosotros {
+    padding: 5rem 0;
+}
+
+#nosotros h2 {
+    text-align: center;
+}
+
+#nosotros h2::after {
+    background-image: url(../../assets/img/separador.png);
+    background-position: 50%;
+    background-repeat: no-repeat;
+    content: "";
+    display: block;
+    height: 10rem;
+    margin: 0 auto;
+}
+
+@media (min-width: 768px) {
+    .nosotros_structure {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 2rem;
+    }
+}
+
+.nosotros-item {
+    text-align: center;
+}
+
+.nosotros-item img {
+    margin: 0 auto;
+}

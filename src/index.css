@@ -1,0 +1,9 @@
+@import url(./styles/base/fonts.css);
+@import url(./styles/base/global.css);
+
+@import url(./styles/components/header.css);
+@import url(./styles/components/hero.css);
+@import url(./styles/components/nosotros.css);
+@import url(./styles/components/clases.css);
+@import url(./styles/components/escuela.css);
+@import url(./styles/components/footer.css);
